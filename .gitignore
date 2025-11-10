@@ -1,0 +1,4 @@
+.env
+target/
+.idea
+src/test/resources/application-local.properties
